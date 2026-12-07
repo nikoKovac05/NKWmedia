@@ -1,7 +1,7 @@
 function App() {
     return (
         <main>
-            <h1>NKWmedia</h1>
+            <h1>NKWmedia v0.0</h1>
             <p>Audio and video downloader</p>
         </main>
     );

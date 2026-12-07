@@ -16,8 +16,15 @@ function createWindow() {
         }
     });
 
-    mainWindow.loadURL("about:blank");
-}
+    const isDev = !app.isPackaged &&
+    app.commandLine.hasSwitch("dev");
+
+    if (isDev) {
+        mainWindow.loadURL("http://127.0.0.1:5173");
+    } else {
+        mainWindow.loadFile("dist/index.html");
+    }
+    }
 
 app.whenReady().then(() => {
     createWindow();
